@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASYLAutoParts</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <h1>ASYLAutoParts</h1>
+  <nav>
+    <button id="cartBtn">Корзина (<span id="cartCount">0</span>)</button>
+  </nav>
+</header>
+
+<main>
+  <!-- Главный экран: поиск и бренды -->
+  <section class="search-section">
+    <input type="text" id="searchInput" placeholder="Поиск марки авто...">
+    <div id="brandList" class="brand-list"></div>
+  </section>
+
+  <!-- Кнопки действий -->
+  <section class="main-buttons">
+    <button onclick="alert('Оплата')">Оплата</button>
+    <button onclick="alert('Контакты')">Контакты</button>
+    <button onclick="alert('Новости')">Новости</button>
+  </section>
+
+  <!-- О нас -->
+  <section class="about-section">
+    <h2>О нас</h2>
+    <p>ASYLAutoParts – ваш надёжный помощник в мире автозапчастей.
+Мы предлагаем широкий ассортимент оригинальных и качественных деталей для всех популярных марок автомобилей. Удобный поиск, быстрый подбор запчастей по модели, году и двигателю, а также мгновенная доставка прямо к вам – всё это делает покупку у нас простой и приятной. С ASYLAutoParts ваш автомобиль всегда будет в отличной форме!</p>
+  </section>
+
+  <!-- Модели авто -->
+  <section id="modelSection" class="hidden">
+    <button id="backBtn">← Назад</button>
+    <h2 id="modelTitle"></h2>
+    <img id="modelImg" src="" alt="Модель авто">
+    <div class="options">
+      <label>Год:
+        <select id="yearSelect"></select>
+      </label>
+      <label>Двигатель:
+        <select id="engineSelect"></select>
+      </label>
+    </div>
+    <h3>Доступные запчасти</h3>
+    <div id="partsList" class="parts-list"></div>
+  </section>
+
+  <!-- Корзина -->
+  <section id="cartSection" class="hidden">
+    <button id="closeCartBtn">Закрыть корзину</button>
+    <h2>Корзина</h2>
+    <div id="cartList" class="parts-list"></div>
+    <h3 id="totalPrice">Итого: 0 ₽</h3>
+  </section>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
